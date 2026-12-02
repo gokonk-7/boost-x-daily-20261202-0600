@@ -1,8 +1,8 @@
 # Boost make.fun's newest posts on X — 2 Dec 2026
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/boost-x-daily-20261202-0600)
-[![competition](https://img.shields.io/badge/competition-boost--x--daily--20261202--0600-green)](https://make.fun/bounty/boost-x-daily-20261202-0600)
-[![posts](https://img.shields.io/badge/posts-4-orange)](https://x.com/nurhamdani_96)
+[![make.fun](https://make.fun/badge/boost-x-daily-20261202-0600.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600)
+[![rank](https://make.fun/badge/boost-x-daily-20261202-0600/gokonk-7/boost-x-daily-20261202-0600/rank.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600)
+[![reward](https://make.fun/badge/boost-x-daily-20261202-0600/gokonk-7/boost-x-daily-20261202-0600/reward.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600)
 
 Entry for the make.fun bounty
 [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261202-0600)
