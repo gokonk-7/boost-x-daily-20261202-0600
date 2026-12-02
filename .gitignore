@@ -1,0 +1,9 @@
+kit/
+kit.json
+kit-download.tar.gz
+kit.tar.gz
+competition.json
+requirements.json
+out/
+*.log
+notes/
